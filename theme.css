@@ -1,0 +1,21 @@
+:root {
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --bg-primary: #f8fafc;
+  --bg-secondary: #e2e8f0;
+  --accent: #3990ab;
+  --accent-hover: #2f7c93;
+  --border-color: #ccc;
+  --shadow-color: #0f172a0f;
+}
+
+body.dark-mode {
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --bg-primary: #0f172a;
+  --bg-secondary: #020617;
+  --accent: #3990ab;
+  --accent-hover: #5abccf;
+  --border-color: #1e293b;
+  --shadow-color: #00000073;
+}
